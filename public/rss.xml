@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Joey - AI Architect & Developer</title>
+    <description>AI architect | build what I care about, think what I observe</description>
+    <link>https://joeywan83658250.github.io/joey-personal-site</link>
+    <atom:link href="https://joeywan83658250.github.io/joey-personal-site/rss.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 01 Jan 2024 00:00:00 GMT</lastBuildDate>
+    <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+    <ttl>60</ttl>
+    
+    <item>
+      <title>When AI Becomes the Note</title>
+      <description>If AI lives inside notes, every box and line can think.</description>
+      <link>https://joeywan83658250.github.io/joey-personal-site/posts/ai-becomes-note</link>
+      <guid isPermaLink="true">https://joeywan83658250.github.io/joey-personal-site/posts/ai-becomes-note</guid>
+      <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+      <category>AI</category>
+      <category>Notes</category>
+      <category>Design</category>
+    </item>
+    
+    <item>
+      <title>GEO vs SEO: What Actually Matters</title>
+      <description>Prompts → Citations → Content velocity > links.</description>
+      <link>https://joeywan83658250.github.io/joey-personal-site/blog/geo-vs-seo</link>
+      <guid isPermaLink="true">https://joeywan83658250.github.io/joey-personal-site/blog/geo-vs-seo</guid>
+      <pubDate>Fri, 27 Dec 2023 00:00:00 GMT</pubDate>
+      <category>GEO</category>
+      <category>SEO</category>
+      <category>Marketing</category>
+    </item>
+    
+    <item>
+      <title>Zettelkasten x GTD: Shipping Thoughts, Not Guilt</title>
+      <description>Turn fleeting sparks into shipped artifacts.</description>
+      <link>https://joeywan83658250.github.io/joey-personal-site/blog/zettle-gtd</link>
+      <guid isPermaLink="true">https://joeywan83658250.github.io/joey-personal-site/blog/zettle-gtd</guid>
+      <pubDate>Mon, 04 Dec 2023 00:00:00 GMT</pubDate>
+      <category>Productivity</category>
+      <category>iOS</category>
+      <category>SwiftUI</category>
+    </item>
+    
+    <item>
+      <title>Reddit Social Listening: Minimal Viable Signals</title>
+      <description>What's the least we can measure to decide where to show up?</description>
+      <link>https://joeywan83658250.github.io/joey-personal-site/notes/reddit-signals</link>
+      <guid isPermaLink="true">https://joeywan83658250.github.io/joey-personal-site/notes/reddit-signals</guid>
+      <pubDate>Wed, 22 Nov 2023 00:00:00 GMT</pubDate>
+      <category>Reddit</category>
+      <category>Research</category>
+    </item>
+  </channel>
+</rss>
